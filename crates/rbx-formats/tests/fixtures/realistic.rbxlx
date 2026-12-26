@@ -1,0 +1,196 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+  <External>null</External>
+  <External>nil</External>
+  <Item class="Workspace" referent="RBX1">
+    <Properties>
+      <string name="Name">Workspace</string>
+      <float name="Gravity">196.2</float>
+      <bool name="StreamingEnabled">false</bool>
+    </Properties>
+    <Item class="Part" referent="RBX2">
+      <Properties>
+        <string name="Name">Baseplate</string>
+        <Vector3 name="size">
+          <X>512</X>
+          <Y>20</Y>
+          <Z>512</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>-10</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+        <BrickColor name="BrickColor">194</BrickColor>
+        <EnumItem name="TopSurface">0</EnumItem>
+      </Properties>
+    </Item>
+    <Item class="SpawnLocation" referent="RBX3">
+      <Properties>
+        <string name="Name">SpawnLocation</string>
+        <Vector3 name="size">
+          <X>12</X>
+          <Y>1</Y>
+          <Z>12</Z>
+        </Vector3>
+        <bool name="Neutral">true</bool>
+        <float name="Duration">0</float>
+      </Properties>
+    </Item>
+    <Item class="Model" referent="RBX4">
+      <Properties>
+        <string name="Name">Props</string>
+      </Properties>
+      <Item class="Part" referent="RBX5">
+        <Properties>
+          <string name="Name">Crate</string>
+          <Vector3 name="size">
+            <X>4</X>
+            <Y>4</Y>
+            <Z>4</Z>
+          </Vector3>
+          <Color3 name="Color">
+            <R>0.76862746</R>
+            <G>0.15686275</G>
+            <B>0.10980392</B>
+          </Color3>
+        </Properties>
+      </Item>
+      <Item class="Script" referent="RBX6">
+        <Properties>
+          <string name="Name">Hello</string>
+          <ProtectedString name="Source"><![CDATA[print("hello from crate")]]></ProtectedString>
+          <bool name="Disabled">false</bool>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+  <Item class="Lighting" referent="RBX7">
+    <Properties>
+      <string name="Name">Lighting</string>
+      <Color3 name="Ambient">
+        <R>0.1</R>
+        <G>0.1</G>
+        <B>0.1</B>
+      </Color3>
+      <float name="ClockTime">14.5</float>
+    </Properties>
+  </Item>
+  <Item class="ReplicatedStorage" referent="RBX8">
+    <Properties>
+      <string name="Name">ReplicatedStorage</string>
+    </Properties>
+    <Item class="ModuleScript" referent="RBX9">
+      <Properties>
+        <string name="Name">Util</string>
+        <ProtectedString name="Source">return { version = 1 }</ProtectedString>
+      </Properties>
+    </Item>
+    <Item class="Folder" referent="RBX10">
+      <Properties>
+        <string name="Name">Assets</string>
+      </Properties>
+      <Item class="StringValue" referent="RBX11">
+        <Properties>
+          <string name="Name">Greeting</string>
+          <string name="Value">hello &amp; welcome</string>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX12">
+        <Properties>
+          <string name="Name">Floating</string>
+          <Vector3 name="Size">
+            <X>2</X>
+            <Y>2</Y>
+            <Z>2</Z>
+          </Vector3>
+          <bool name="Anchored">true</bool>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+  <Item class="StarterGui" referent="RBX13">
+    <Properties>
+      <string name="Name">StarterGui</string>
+    </Properties>
+    <Item class="ScreenGui" referent="RBX14">
+      <Properties>
+        <string name="Name">HUD</string>
+        <bool name="Enabled">true</bool>
+        <bool name="ResetOnSpawn">false</bool>
+      </Properties>
+      <Item class="TextLabel" referent="RBX15">
+        <Properties>
+          <string name="Name">Title</string>
+          <string name="Text">Hello World</string>
+          <UDim2 name="Position">
+            <XS>0.5</XS>
+            <XO>-100</XO>
+            <YS>0</YS>
+            <YO>20</YO>
+          </UDim2>
+          <UDim2 name="Size">
+            <XS>0</XS>
+            <XO>200</XO>
+            <YS>0</YS>
+            <YO>50</YO>
+          </UDim2>
+          <Color3 name="TextColor3">
+            <R>1</R>
+            <G>0.5</G>
+            <B>0</B>
+          </Color3>
+          <float name="TextSize">24</float>
+          <Content name="Texture"><url>rbxassetid://123456</url></Content>
+          <NumberRange name="Range">1, 10</NumberRange>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+  <Item class="Part" referent="RBX16">
+    <Properties>
+      <string name="Name">ViaParentRef</string>
+      <Ref name="Parent">RBX2</Ref>
+      <Vector3 name="size">
+        <X>1</X>
+        <Y>1</Y>
+        <Z>1</Z>
+      </Vector3>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX17">
+    <Properties>
+      <string name="Name">FutureStuff</string>
+      <BinaryString name="Blob">AQID</BinaryString>
+      <FutureProperty name="Mystery">
+        <Foo>42</Foo>
+        <Bar>text</Bar>
+      </FutureProperty>
+      <NumberSequence name="Sizes">
+        <Keypoint>
+          <Time>0</Time>
+          <Value>1</Value>
+          <Envelope>0</Envelope>
+        </Keypoint>
+        <Keypoint>
+          <Time>1</Time>
+          <Value>3</Value>
+          <Envelope>0.5</Envelope>
+        </Keypoint>
+      </NumberSequence>
+    </Properties>
+  </Item>
+</roblox>

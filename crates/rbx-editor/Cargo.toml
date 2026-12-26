@@ -1,0 +1,24 @@
+[package]
+name = "rbx-editor"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+default = []
+gui = ["dep:eframe"]
+
+[dependencies]
+rbx-core.workspace = true
+rbx-formats.workspace = true
+rbx-script.workspace = true
+rbx-render.workspace = true
+rbx-physics.workspace = true
+rbx-terrain.workspace = true
+rbx-reflect.workspace = true
+eframe = { version = "0.31", optional = true, default-features = false, features = ["glow", "default_fonts", "x11", "wayland"] }
+
+[[bin]]
+name = "ruststudio-editor"
+path = "src/bin/ruststudio_editor.rs"
+required-features = ["gui"]

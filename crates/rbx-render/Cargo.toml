@@ -1,0 +1,8 @@
+[package]
+name = "rbx-render"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rbx-core.workspace = true

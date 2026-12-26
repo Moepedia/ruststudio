@@ -1,0 +1,15 @@
+[package]
+name = "rbx-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "ruststudio"
+path = "src/main.rs"
+
+[dependencies]
+rbx-core.workspace = true
+rbx-formats.workspace = true
+rbx-script.workspace = true
+rbx-physics.workspace = true

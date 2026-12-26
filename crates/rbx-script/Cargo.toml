@@ -1,0 +1,15 @@
+[package]
+name = "rbx-script"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "rbx_script"
+path = "src/lib.rs"
+
+[dependencies]
+rbx-core.workspace = true
+mlua = { version = "0.9", features = ["luau", "vendored"] }
+
+

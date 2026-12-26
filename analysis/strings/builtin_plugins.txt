@@ -1,0 +1,6 @@
+rplg_sabuiltin_Assistant.rbxm_Assistant
+rplg_sabuiltin_CreatorConfig.rbxm_CreatorConfig
+rplg_sabuiltin_CreatorStore.rbxm_CreatorStore
+rplg_sabuiltin_ExplorerPlugin.rbxm_ExplorerPlugin
+rplg_sabuiltin_ReactDevTools.rbxm_ReactDevTools
+rplg_sabuiltin_Ribbon.rbxm_

@@ -1,0 +1,10 @@
+C:\actions-runner\_work\datadog-dd-win-prof\datadog-dd-win-prof\build\src\dd-win-prof\Release\dd-win-prof.pdb
+C:\buildAgent\work\gameenginebuck2------43\buck-out\v2\art\root\24ba237293150fa1\Client\RobloxStudio\Platform\NativeDialogManager\NativeDialog\___NativeDialog.exe__\NativeDialog.pdb
+C:\buildAgent\work\gameenginebuck2------43\buck-out\v2\art\root\24ba237293150fa1\Client\RobloxStudio\Platform\StudioCrashHandler\RobloxCrashHandler\___loader.exe__\RobloxCrashHandler.pdb
+C:\buildAgent\work\gameenginebuck2------43\buck-out\v2\art\root\24ba237293150fa1\Client\ThirdParty\Qtitan\Office2016Style\__office2016style__\QtitanOffice2016Style.pdb
+C:\buildAgent\work\gameenginebuck2------43\buck-out\v2\art\root\24ba237293150fa1\Client\ThirdParty\Qtitan\__base__\QtitanBase.pdb
+C:\buildAgent\work\gameenginebuck2------43\buck-out\v2\art\root\24ba237293150fa1\Client\ThirdParty\Qtitan\__docking__\QtitanDocking.pdb
+C:\buildAgent\work\gameenginebuck2------43\buck-out\v2\art\root\71e5e7ef8a3d2d0e\Client\RobloxStudio\Integration\StudioApp\___RobloxStudio.exe__\RobloxStudioBeta.pdb
+StudioMCP.pdb
+compiler: cl  /Zi /Fdossl_static.pdb /MT /Zl /Gs0 /GF /Gy /W3 /wd4090 /nologo /O2 -Oy- -DL_ENDIAN -DOPENSSL_PIC -D"OPENSSL_BUILDING_OPENSSL" -D"OPENSSL_SYS_WIN32" -D"WIN32_LEAN_AND_MEAN" -D"UNICODE" -D"_UNICODE" -D"_CRT_SECURE_NO_DEPRECATE" -D"_WINSOCK_DEPRECATED_NO_WARNINGS" -D"NDEBUG" -DOPENSSL_NO_AUTOLOAD_CONFIG=1
+datadog_profiling_ffi.pdb

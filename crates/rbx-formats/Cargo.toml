@@ -1,0 +1,10 @@
+[package]
+name = "rbx-formats"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rbx-core.workspace = true
+roxmltree = "0.20"
+lz4_flex = { version = "0.11", default-features = false, features = ["std"] }

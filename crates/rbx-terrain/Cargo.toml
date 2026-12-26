@@ -1,0 +1,13 @@
+[package]
+name = "rbx-terrain"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rbx-core.workspace = true
+zstd = "0.13"
+
+[lib]
+name = "rbx_terrain"
+path = "src/lib.rs"

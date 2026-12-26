@@ -1,0 +1,32 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/rbx-core",
+    "crates/rbx-formats",
+    "crates/rbx-script",
+    "crates/rbx-render",
+    "crates/rbx-editor",
+    "crates/rbx-reflect",
+    "crates/rbx-physics",
+    "crates/rbx-terrain",
+    "crates/rbx-cli",
+    "crates/rbx-gui",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+rbx-core = { path = "crates/rbx-core" }
+rbx-formats = { path = "crates/rbx-formats" }
+rbx-script = { path = "crates/rbx-script" }
+rbx-render = { path = "crates/rbx-render" }
+rbx-editor = { path = "crates/rbx-editor" }
+rbx-reflect = { path = "crates/rbx-reflect" }
+rbx-physics = { path = "crates/rbx-physics" }
+rbx-terrain = { path = "crates/rbx-terrain" }
+
+[profile.dev]
+opt-level = 1
